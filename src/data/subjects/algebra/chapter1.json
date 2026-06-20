@@ -1,0 +1,131 @@
+{
+  "id": "linear-equations",
+  "title": "Linear Equations in Two Variables",
+  "chapterNumber": 1,
+  "estimatedRevisionTime": "15 minutes",
+  "marksWeightage": "12 marks",
+  "difficulty": 2,
+  "fiveMinuteSummary": [
+    "A linear equation in two variables has form ax + by + c = 0.",
+    "Graph of ax + by + c = 0 is a straight line.",
+    "Solution is any pair (x, y) that satisfies the equation.",
+    "Simultaneous equations can be solved by substitution or elimination.",
+    "Word problems translate to two equations in x and y."
+  ],
+  "detailedSummary": "Linear equations in two variables are fundamental to Algebra. The general form $ax + by + c = 0$ represents a straight line when plotted. Solving pairs of such equations gives the point of intersection. Methods include **substitution**, **elimination**, and **cross-multiplication**. Board questions often involve forming equations from word problems about age, money, or speed-distance.",
+  "learningObjectives": [
+    "Write linear equations in standard form ax + by + c = 0.",
+    "Find solutions and plot lines on coordinate plane.",
+    "Solve simultaneous linear equations using multiple methods.",
+    "Form equations from real-life word problems.",
+    "Interpret graphical solutions as intersection points."
+  ],
+  "importantTopics": [
+    "Standard form of linear equations",
+    "Graphical method of solution",
+    "Substitution method",
+    "Elimination method",
+    "Cross-multiplication method",
+    "Word problems"
+  ],
+  "importantDefinitions": [
+    "\"Linear Equation in Two Variables\": An equation of the form $ax + by + c = 0$ where a, b, c are real numbers and a, b are not both zero.",
+    "\"Solution\": An ordered pair (x, y) that satisfies the equation.",
+    "\"Consistent System\": Equations having at least one common solution.",
+    "\"Inconsistent System\": Parallel lines with no common solution."
+  ],
+  "allImportantFormulas": [
+    { "latex": "$ax + by + c = 0$", "plain": "General form: ax + by + c = 0" },
+    { "latex": "$y = mx + c$", "plain": "Slope-intercept form" },
+    { "latex": "$\\frac{x}{a} + \\frac{y}{b} = 1$", "plain": "Intercept form" },
+    { "latex": "$\\frac{x}{a_1} = \\frac{y}{b_1} = \\frac{1}{c_1}$", "plain": "Cross-multiplication setup" }
+  ],
+  "mostImportantQuestions": [
+    {
+      "question": "Solve: $2x + 3y = 12$ and $x - y = 1$.",
+      "answer": "$x = 3, y = 2$",
+      "steps": "From x - y = 1, x = y + 1. Substitute: 2(y+1) + 3y = 12 → 5y = 10 → y = 2, x = 3.",
+      "difficulty": 2,
+      "marks": 3,
+      "topic": "Simultaneous equations",
+      "examTip": "Always verify by substituting back into both equations."
+    },
+    {
+      "question": "The sum of two numbers is 35 and their difference is 13. Find the numbers.",
+      "answer": "24 and 11",
+      "steps": "Let numbers be x, y. x + y = 35, x - y = 13. Adding: 2x = 48, x = 24, y = 11.",
+      "difficulty": 2,
+      "marks": 4,
+      "topic": "Word problems",
+      "examTip": "Define variables clearly before forming equations."
+    }
+  ],
+  "previousYearQuestions": [
+    { "year": 2024, "source": "SSC Board", "question": "Solve graphically: $x + y = 5$ and $x - y = 1$.", "answer": "Intersection at (3, 2)", "marks": 4, "difficulty": 2, "frequency": 1 },
+    { "year": 2023, "source": "SSC Board", "question": "Solve by elimination: $3x + 2y = 11$ and $2x + 3y = 4$.", "answer": "$x = 5, y = -2$", "marks": 3, "difficulty": 3, "frequency": 1 },
+    { "year": 2022, "source": "SSC Board", "question": "Five years ago, father was 3 times son's age. Ten years hence, father will be twice son's age. Find ages.", "answer": "Father 40, Son 15", "marks": 4, "difficulty": 4, "frequency": 1 }
+  ],
+  "mostRepeatedQuestions": [
+    { "question": "Solve simultaneous equations by substitution method.", "occurrences": 3, "answer": "Use x = ... from one equation and substitute in other." },
+    { "question": "Age-based word problem forming two linear equations.", "occurrences": 2, "answer": "Define present ages, write equations for past/future conditions." }
+  ],
+  "lastMinuteRevision": [
+    "ax + by + c = 0 is the standard form.",
+    "Graphical solution = point of intersection of two lines.",
+    "Parallel lines → no solution (inconsistent).",
+    "Coincident lines → infinite solutions.",
+    "Always check your answer in BOTH equations."
+  ],
+  "revisionChecklist": [
+    "Can write equation from word problem",
+    "Know substitution & elimination methods",
+    "Can plot a line from its equation",
+    "Understand consistent vs inconsistent systems"
+  ],
+  "goodPracticeQuestions": [
+    { "question": "Solve: $5x - 3y = 4$ and $3x + 5y = 14$.", "answer": "$x = 2, y = 2$", "difficulty": 3 },
+    { "question": "Find k if $kx + 3y = 5$ and $2x - y = 4$ have unique solution.", "answer": "$k \\neq -6$", "difficulty": 3 }
+  ],
+  "mcqs": [
+    {
+      "question": "The graph of $2x + 3y = 6$ is a:",
+      "options": ["Parabola", "Straight line", "Circle", "Hyperbola"],
+      "correctIndex": 1,
+      "explanation": "Linear equations in two variables always represent straight lines."
+    },
+    {
+      "question": "Solution of $x + y = 7$ and $x - y = 3$ is:",
+      "options": ["(4, 3)", "(5, 2)", "(3, 4)", "(2, 5)"],
+      "correctIndex": 1,
+      "explanation": "Adding equations: 2x = 10, x = 5. Then y = 2."
+    },
+    {
+      "question": "If lines are parallel, the system is:",
+      "options": ["Consistent", "Inconsistent", "Dependent", "Unique"],
+      "correctIndex": 1,
+      "explanation": "Parallel lines never intersect, so no common solution exists."
+    }
+  ],
+  "flashcards": [
+    { "front": "General form of linear equation in two variables?", "back": "$ax + by + c = 0$ where a, b not both zero." },
+    { "front": "What does the solution (x, y) represent graphically?", "back": "A point on the line satisfying the equation." },
+    { "front": "Two methods to solve simultaneous equations?", "back": "Substitution and Elimination (also Cross-multiplication)." }
+  ],
+  "commonMistakes": [
+    "Sign errors when substituting negative values.",
+    "Forgetting to check solution in both equations.",
+    "Confusing slope with intercept in word problems.",
+    "Not converting word problems to standard form."
+  ],
+  "examTips": [
+    "Draw neat graphs with proper scale for graphical method questions.",
+    "Label axes and mark intersection point clearly.",
+    "Show each step of elimination/substitution for partial marks.",
+    "Define variables at the start of word problems."
+  ],
+  "tags": ["algebra", "linear", "graph", "simultaneous"],
+  "resources": [
+    { "type": "Balbharati Textbook", "url": "https://balbharati.in/algebra-maths1" }
+  ],
+  "metadata": { "author": "Durva Revision Platform", "generatedDate": "2026-06-20" }
+}

@@ -1,0 +1,11 @@
+{
+  "id": "algebra",
+  "name": "Algebra (Mathematics Part 1)",
+  "shortName": "Algebra",
+  "icon": "calculator",
+  "color": "blue",
+  "gradient": "from-blue-500 to-cyan-500",
+  "description": "Master Linear Equations, Quadratics, AP, Financial Planning, Probability & Statistics for SSC Board 2027.",
+  "totalMarks": 40,
+  "order": 1
+}

@@ -1,0 +1,66 @@
+{
+  "id": "probability",
+  "title": "Probability",
+  "chapterNumber": 5,
+  "estimatedRevisionTime": "12 minutes",
+  "marksWeightage": "8 marks",
+  "difficulty": 3,
+  "fiveMinuteSummary": [
+    "Probability = Favourable outcomes / Total outcomes.",
+    "P(E) is always between 0 and 1.",
+    "P(E) + P(not E) = 1",
+    "Sample space = all possible outcomes.",
+    "For dice, coins, cards — list sample space first."
+  ],
+  "detailedSummary": "Probability measures the likelihood of an event. For equally likely outcomes, $P(E) = \\frac{\\text{favourable}}{\\text{total}}$. Key concepts include sample space, event, complementary event, and impossible/certain events. Board questions use dice, coins, cards, and bags of balls.",
+  "learningObjectives": [
+    "Define sample space and events.",
+    "Calculate probability of simple events.",
+    "Use complementary probability.",
+    "Solve problems with dice, coins, and cards.",
+    "Distinguish between theoretical and experimental probability."
+  ],
+  "importantTopics": ["Sample space", "Event probability", "Complementary events", "Dice & coin problems", "Card problems"],
+  "importantDefinitions": [
+    "\"Sample Space (S)\": Set of all possible outcomes of an experiment.",
+    "\"Event (E)\": A subset of sample space.",
+    "\"Probability\": $P(E) = n(E)/n(S)$ for equally likely outcomes.",
+    "\"Complementary Event\": Event that E does NOT occur; $P(E') = 1 - P(E)$."
+  ],
+  "allImportantFormulas": [
+    { "latex": "$P(E) = \\frac{n(E)}{n(S)}$", "plain": "Probability = favourable / total" },
+    { "latex": "$P(E') = 1 - P(E)$", "plain": "Complementary probability" },
+    { "latex": "$0 \\leq P(E) \\leq 1$", "plain": "Probability range" }
+  ],
+  "mostImportantQuestions": [
+    { "question": "A die is thrown. Find P(getting an even number).", "answer": "$P = 1/2$", "steps": "Favourable: {2,4,6} = 3. Total = 6. P = 3/6 = 1/2.", "difficulty": 1, "marks": 2, "topic": "Dice", "examTip": "List favourable outcomes explicitly." },
+    { "question": "Two coins tossed. Find P(at least one head).", "answer": "$P = 3/4$", "steps": "S = {HH, HT, TH, TT}. Favourable = 3. P = 3/4.", "difficulty": 2, "marks": 3, "topic": "Coins", "examTip": "Use complement: 1 - P(no heads) = 1 - 1/4 = 3/4." }
+  ],
+  "previousYearQuestions": [
+    { "year": 2024, "source": "SSC Board", "question": "One card drawn from 52. P(red card)?", "answer": "26/52 = 1/2", "marks": 2, "difficulty": 1, "frequency": 1 },
+    { "year": 2022, "source": "SSC Board", "question": "Bag has 3 red, 5 blue balls. P(red)?", "answer": "3/8", "marks": 2, "difficulty": 2, "frequency": 1 }
+  ],
+  "mostRepeatedQuestions": [
+    { "question": "Probability with a single die.", "occurrences": 3, "answer": "List sample space {1,2,3,4,5,6}." },
+    { "question": "Two coins tossed probability.", "occurrences": 2, "answer": "S has 4 outcomes: HH, HT, TH, TT." }
+  ],
+  "lastMinuteRevision": ["P = favourable/total", "P ranges 0 to 1", "P(E') = 1 - P(E)", "List sample space first", "52 cards: 26 red, 26 black"],
+  "revisionChecklist": ["Can list sample space", "Know complementary events", "Handle dice/coin/card problems", "Express as fraction in lowest terms"],
+  "goodPracticeQuestions": [
+    { "question": "P(odd number on die)?", "answer": "1/2", "difficulty": 1 },
+    { "question": "P(king from deck)?", "answer": "4/52 = 1/13", "difficulty": 2 }
+  ],
+  "mcqs": [
+    { "question": "P(impossible event) =", "options": ["0", "1", "0.5", "undefined"], "correctIndex": 0, "explanation": "An impossible event has probability 0." },
+    { "question": "P(getting 7 on a die) =", "options": ["1/6", "0", "1", "1/7"], "correctIndex": 1, "explanation": "7 is not on a standard die — impossible event." }
+  ],
+  "flashcards": [
+    { "front": "Probability formula?", "back": "$P(E) = n(E)/n(S)$" },
+    { "front": "Complementary event?", "back": "$P(E') = 1 - P(E)$" }
+  ],
+  "commonMistakes": ["Not listing all outcomes in sample space", "Forgetting to simplify fractions", "Counting duplicate outcomes in coins", "Confusing 'at least' with 'exactly'"],
+  "examTips": ["Always write sample space S first", "Use complement for 'at least' problems", "Simplify final probability fraction"],
+  "tags": ["algebra", "probability", "statistics"],
+  "resources": [{ "type": "Balbharati Textbook", "url": "https://balbharati.in/algebra-maths1" }],
+  "metadata": { "author": "Durva Revision Platform", "generatedDate": "2026-06-20" }
+}

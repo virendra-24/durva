@@ -1,0 +1,67 @@
+{
+  "id": "statistics",
+  "title": "Statistics",
+  "chapterNumber": 6,
+  "estimatedRevisionTime": "15 minutes",
+  "marksWeightage": "12 marks",
+  "difficulty": 3,
+  "fiveMinuteSummary": [
+    "Mean = Sum of observations / Number of observations.",
+    "Median = middle value when data is arranged in order.",
+    "Mode = most frequently occurring value.",
+    "For grouped data, use class marks and frequency tables.",
+    "Board questions often ask mean, median, mode from a frequency table."
+  ],
+  "detailedSummary": "Statistics deals with collecting, organizing, and interpreting data. Measures of central tendency — **mean**, **median**, and **mode** — summarize data. For grouped frequency distributions, use midpoints (class marks) and cumulative frequency. Board papers frequently test calculation from tabulated data and interpretation of results.",
+  "learningObjectives": [
+    "Calculate mean, median, and mode for raw data.",
+    "Compute mean for grouped frequency distribution.",
+    "Find median using cumulative frequency.",
+    "Identify mode from frequency table.",
+    "Interpret statistical results in context."
+  ],
+  "importantTopics": ["Mean (direct method)", "Median (grouped data)", "Mode", "Frequency distribution", "Cumulative frequency"],
+  "importantDefinitions": [
+    "\"Mean (x̄)\": Average of all observations.",
+    "\"Median\": Middle value when data is sorted; divides data in half.",
+    "\"Mode\": Value with highest frequency.",
+    "\"Class Mark\": Midpoint of a class interval = (upper + lower)/2."
+  ],
+  "allImportantFormulas": [
+    { "latex": "$\\bar{x} = \\frac{\\sum x_i}{n}$", "plain": "Mean of raw data" },
+    { "latex": "$\\bar{x} = \\frac{\\sum f_i x_i}{\\sum f_i}$", "plain": "Mean of grouped data" },
+    { "latex": "$Median = L + \\frac{N/2 - cf}{f} \\times h$", "plain": "Median formula (grouped)" },
+    { "latex": "$Mode = L + \\frac{f_1 - f_0}{2f_1 - f_0 - f_2} \\times h$", "plain": "Mode formula (grouped)" }
+  ],
+  "mostImportantQuestions": [
+    { "question": "Find mean of: 5, 8, 12, 15, 20.", "answer": "Mean = 12", "steps": "Sum = 60, n = 5. Mean = 60/5 = 12.", "difficulty": 1, "marks": 2, "topic": "Mean", "examTip": "Sum all values before dividing." },
+    { "question": "Find median of: 3, 7, 8, 12, 15, 18, 22.", "answer": "Median = 12", "steps": "Middle value of 7 sorted numbers is 4th = 12.", "difficulty": 2, "marks": 2, "topic": "Median", "examTip": "Arrange in ascending order first." }
+  ],
+  "previousYearQuestions": [
+    { "year": 2024, "source": "SSC Board", "question": "Find mean from frequency table with classes 0-10, 10-20, etc.", "answer": "Use Σfixi/Σfi", "marks": 4, "difficulty": 3, "frequency": 2 },
+    { "year": 2023, "source": "SSC Board", "question": "Find median of grouped data.", "answer": "Apply median formula with L, cf, f, h.", "marks": 4, "difficulty": 4, "frequency": 1 }
+  ],
+  "mostRepeatedQuestions": [
+    { "question": "Calculate mean from frequency distribution.", "occurrences": 3, "answer": "Use class marks × frequency." },
+    { "question": "Find median of grouped data.", "occurrences": 2, "answer": "Locate N/2 in cumulative frequency column." }
+  ],
+  "lastMinuteRevision": ["Mean = sum/n", "Median = middle value", "Mode = highest frequency", "Class mark = (L+U)/2", "For grouped: use Σfixi/Σfi"],
+  "revisionChecklist": ["Can find mean, median, mode", "Know grouped data formulas", "Can read frequency tables", "Understand cumulative frequency"],
+  "goodPracticeQuestions": [
+    { "question": "Mean of 10, 20, 30, 40, 50?", "answer": "30", "difficulty": 1 },
+    { "question": "Mode of 2, 3, 3, 5, 7, 3, 9?", "answer": "3", "difficulty": 1 }
+  ],
+  "mcqs": [
+    { "question": "Mean of 4, 6, 8, 10 is:", "options": ["6", "7", "8", "9"], "correctIndex": 1, "explanation": "Sum = 28, n = 4. Mean = 7." },
+    { "question": "Which measure uses class marks?", "options": ["Mode only", "Mean of grouped data", "Range", "None"], "correctIndex": 1, "explanation": "Grouped mean uses midpoints (class marks) of each interval." }
+  ],
+  "flashcards": [
+    { "front": "Mean formula?", "back": "$\\bar{x} = \\sum x / n$" },
+    { "front": "What is mode?", "back": "Most frequently occurring value." }
+  ],
+  "commonMistakes": ["Forgetting to divide by total frequency", "Not arranging data before finding median", "Using wrong class boundaries", "Calculation errors in grouped formulas"],
+  "examTips": ["Make a clear table for grouped data", "Show class marks calculation", "Verify median class using N/2", "Box final answer with units if applicable"],
+  "tags": ["algebra", "statistics", "mean", "median", "mode"],
+  "resources": [{ "type": "Balbharati Textbook", "url": "https://balbharati.in/algebra-maths1" }],
+  "metadata": { "author": "Durva Revision Platform", "generatedDate": "2026-06-20" }
+}

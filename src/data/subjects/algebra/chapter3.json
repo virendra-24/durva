@@ -1,0 +1,66 @@
+{
+  "id": "arithmetic-progression",
+  "title": "Arithmetic Progression",
+  "chapterNumber": 3,
+  "estimatedRevisionTime": "12 minutes",
+  "marksWeightage": "8 marks",
+  "difficulty": 2,
+  "fiveMinuteSummary": [
+    "AP is a sequence where each term differs by a constant d (common difference).",
+    "nth term: $a_n = a + (n-1)d$",
+    "Sum of n terms: $S_n = \\frac{n}{2}[2a + (n-1)d]$ or $S_n = \\frac{n}{2}(a + l)$",
+    "Three numbers in AP: a-d, a, a+d",
+    "Board questions ask for nth term, sum, or finding a and d."
+  ],
+  "detailedSummary": "An **Arithmetic Progression (AP)** is a sequence where the difference between consecutive terms is constant, called the common difference $d$. The first term is $a$ and the $n$th term is $a_n = a + (n-1)d$. The sum of first $n$ terms uses $S_n = \\frac{n}{2}[2a+(n-1)d]$. AP appears in board papers for finding missing terms, proving properties, and solving word problems about uniform increase/decrease.",
+  "learningObjectives": [
+    "Identify AP from a given sequence.",
+    "Find nth term and common difference.",
+    "Calculate sum of n terms.",
+    "Solve problems with three numbers in AP.",
+    "Apply AP to real-life situations."
+  ],
+  "importantTopics": ["nth term formula", "Sum of n terms", "Common difference", "Three numbers in AP", "Word problems"],
+  "importantDefinitions": [
+    "\"AP\": Sequence where $a_{n+1} - a_n = d$ (constant) for all n.",
+    "\"Common Difference (d)\": $d = a_2 - a_1 = a_3 - a_2 = ...$",
+    "\"First Term (a)\": The initial term of the sequence."
+  ],
+  "allImportantFormulas": [
+    { "latex": "$a_n = a + (n-1)d$", "plain": "nth term = a + (n-1)d" },
+    { "latex": "$S_n = \\frac{n}{2}[2a + (n-1)d]$", "plain": "Sum of n terms" },
+    { "latex": "$S_n = \\frac{n}{2}(a + l)$", "plain": "Sum using first and last term" },
+    { "latex": "$d = a_n - a_{n-1}$", "plain": "Common difference" }
+  ],
+  "mostImportantQuestions": [
+    { "question": "Find the 15th term of AP: 3, 7, 11, 15, ...", "answer": "$a_{15} = 59$", "steps": "a=3, d=4. $a_{15} = 3 + 14(4) = 59$.", "difficulty": 2, "marks": 2, "topic": "nth term", "examTip": "Identify a and d first." },
+    { "question": "Find sum of first 20 terms of AP: 5, 8, 11, ...", "answer": "$S_{20} = 670$", "steps": "$S_n = \\frac{20}{2}[10 + 19(3)] = 10 × 67 = 670$.", "difficulty": 3, "marks": 3, "topic": "Sum", "examTip": "Use the formula that fits given data." }
+  ],
+  "previousYearQuestions": [
+    { "year": 2024, "source": "SSC Board", "question": "Which term of AP 4, 9, 14, ... is 79?", "answer": "16th term", "marks": 3, "difficulty": 2, "frequency": 1 },
+    { "year": 2022, "source": "SSC Board", "question": "Sum of first 10 terms of AP with a=2, d=3.", "answer": "$S_{10} = 155$", "marks": 3, "difficulty": 2, "frequency": 1 }
+  ],
+  "mostRepeatedQuestions": [
+    { "question": "Find nth term of given AP.", "occurrences": 3, "answer": "Use $a_n = a + (n-1)d$." },
+    { "question": "Find which term equals a given value.", "occurrences": 2, "answer": "Set $a + (n-1)d = value$ and solve for n." }
+  ],
+  "lastMinuteRevision": ["$a_n = a + (n-1)d$", "$S_n = n/2 × (first + last)", "d = second term - first term", "Three in AP: middle ± d"],
+  "revisionChecklist": ["Know nth term formula", "Know both sum formulas", "Can find d from any two terms", "Can solve word problems"],
+  "goodPracticeQuestions": [
+    { "question": "Find d if a=7 and a₁₀=34.", "answer": "d = 3", "difficulty": 2 },
+    { "question": "How many terms of AP 2, 5, 8, ... sum to 155?", "answer": "n = 10", "difficulty": 3 }
+  ],
+  "mcqs": [
+    { "question": "Common difference of AP 2, 5, 8, 11 is:", "options": ["2", "3", "5", "8"], "correctIndex": 1, "explanation": "d = 5 - 2 = 3." },
+    { "question": "10th term of AP with a=1, d=2 is:", "options": ["18", "19", "20", "21"], "correctIndex": 1, "explanation": "a₁₀ = 1 + 9(2) = 19." }
+  ],
+  "flashcards": [
+    { "front": "nth term of AP?", "back": "$a_n = a + (n-1)d$" },
+    { "front": "Sum of n terms?", "back": "$S_n = \\frac{n}{2}[2a+(n-1)d]$" }
+  ],
+  "commonMistakes": ["Using n instead of (n-1) in nth term formula", "Forgetting to divide by 2 in sum formula", "Sign errors with negative d"],
+  "examTips": ["Write a and d clearly before substituting", "Check if n must be a positive integer", "Show formula before substitution"],
+  "tags": ["algebra", "ap", "sequence", "series"],
+  "resources": [{ "type": "Balbharati Textbook", "url": "https://balbharati.in/algebra-maths1" }],
+  "metadata": { "author": "Durva Revision Platform", "generatedDate": "2026-06-20" }
+}

@@ -1,0 +1,188 @@
+{
+  "id": "quadratic-equations",
+  "title": "Quadratic Equations",
+  "chapterNumber": 2,
+  "estimatedRevisionTime": "15 minutes",
+  "marksWeightage": "12 marks",
+  "difficulty": 3,
+  "fiveMinuteSummary": [
+    "Quadratic equations are degree-2 polynomials of form ax²+bx+c=0.",
+    "Solve by factorization, completing the square, or the quadratic formula.",
+    "Sum of roots = -b/a, product of roots = c/a.",
+    "Discriminant Δ = b²-4ac determines root nature: Δ>0 (2 real), Δ=0 (1 real double), Δ<0 (complex).",
+    "Standard steps: write in ax²+bx+c=0 form, compute Δ, then find roots."
+  ],
+  "detailedSummary": "A *quadratic equation* is any equation that can be written in the form $ax^2+bx+c=0$ with $a\\neq0$. Key solution methods include (1) **factorization** when it splits into two binomials, (2) **completing the square**, and (3) using the **quadratic formula**: $x=\\frac{-b\\pm\\sqrt{b^2-4ac}}{2a}$. The *discriminant* $\\Delta=b^2-4ac$ tells us the nature of roots (two distinct, equal, or imaginary). Important relationships (Vieta's formulas) are $x_1+x_2=-b/a$ and $x_1x_2=c/a$. In the board exam, students often need to compute roots by each method and recognize forms. A typical skill is to check whether an equation is quadratic by rewriting it in standard form. In any exam question, always express your final roots clearly and check by substitution.",
+  "learningObjectives": [
+    "Recognize and write quadratic equations in standard form.",
+    "Solve quadratic equations by factorizing when possible.",
+    "Derive and apply the quadratic formula $x=\\frac{-b\\pm\\sqrt{b^2-4ac}}{2a}$.",
+    "Use the discriminant $\\Delta=b^2-4ac$ to determine root types (real/complex).",
+    "Use Vieta's formulas: sum and product of roots.",
+    "Form equations given roots or given sum/product conditions."
+  ],
+  "importantTopics": [
+    "Standard form of a quadratic equation",
+    "Factorization of quadratics",
+    "Completing the square",
+    "Quadratic formula",
+    "Discriminant (Δ) and nature of roots",
+    "Vieta's relations (sum and product of roots)"
+  ],
+  "importantDefinitions": [
+    "\"Quadratic Equation\": An equation of the form $ax^2+bx+c=0$ (with $a\\neq0$).",
+    "\"Root of an equation\": A value of $x$ that satisfies the equation (makes LHS = 0).",
+    "\"Discriminant (Δ)\": $\\Delta=b^2-4ac$, determines how many and what type of solutions the quadratic has.",
+    "\"Nature of roots\": If $\\Delta>0$, two distinct real roots; $\\Delta=0$, one real double root; $\\Delta<0$, two complex roots."
+  ],
+  "allImportantFormulas": [
+    { "latex": "$x = \\frac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}$", "plain": "x = (-b ± √(b² - 4ac)) / (2a)" },
+    { "latex": "$x_1 + x_2 = -\\frac{b}{a}$", "plain": "Sum of roots = -b/a" },
+    { "latex": "$x_1 \\cdot x_2 = \\frac{c}{a}$", "plain": "Product of roots = c/a" },
+    { "latex": "$\\Delta = b^2 - 4ac$", "plain": "Discriminant Δ = b² - 4ac" },
+    { "latex": "$ax^2 + bx + c = 0 \\; (a \\neq 0)$", "plain": "General form: ax²+bx+c=0 (with a≠0)" }
+  ],
+  "mostImportantQuestions": [
+    {
+      "question": "Solve by factorization: $x^2 + x - 20 = 0$.",
+      "answer": "$x = 4$ or $x = -5$.",
+      "steps": "Factorize to (x+5)(x-4)=0, so x=-5 or x=4.",
+      "difficulty": 2,
+      "marks": 3,
+      "topic": "Factorization",
+      "examTip": "Look for two numbers that multiply to c and add to b."
+    },
+    {
+      "question": "Solve by formula: $5x^2 + 13x + 8 = 0$.",
+      "answer": "$x = -1$ or $x = -\\frac{8}{5}$.",
+      "steps": "Compute $\\Delta=13^2-4·5·8=169-160=9$. Then $x=\\frac{-13\\pm3}{10}$ giving x=-1 or -0.8.",
+      "difficulty": 3,
+      "marks": 4,
+      "topic": "Quadratic formula",
+      "examTip": "Show discriminant calculation clearly for partial marks."
+    },
+    {
+      "question": "If one root is 3 of $kx^2 - 10x + 3 = 0$, find k.",
+      "answer": "$k=3$.",
+      "steps": "Substitute x=3: $9k -30 + 3=0$, so $9k=27$, hence $k=3$.",
+      "difficulty": 3,
+      "marks": 2,
+      "topic": "Root substitution",
+      "examTip": "Substitute the given root directly into the equation."
+    },
+    {
+      "question": "Find the equation whose roots have sum 5 and sum of cubes 35.",
+      "answer": "Equation: $x^2 - 5x + 6 = 0$ (roots 2 and 3).",
+      "steps": "If roots are r1+r2=5 and r1³+r2³=35, one finds roots 2 and 3. Then form $x^2-5x+6=0$.",
+      "difficulty": 4,
+      "marks": 4,
+      "topic": "Forming equations",
+      "examTip": "Use Vieta's formulas to form the equation from roots."
+    },
+    {
+      "question": "Check if 2 is a root of $2m^2 - 5m = 0$.",
+      "answer": "No, 2 is not a root (LHS = -2 ≠ 0).",
+      "steps": "Substitute m=2: $2·4 - 5·2 = 8 - 10 = -2$. LHS ≠ 0, so 2 is not a root.",
+      "difficulty": 2,
+      "marks": 2,
+      "topic": "Verification",
+      "examTip": "Always compute LHS and compare with 0."
+    }
+  ],
+  "previousYearQuestions": [
+    { "year": 2023, "source": "SSC Board (Official)", "question": "Solve by factorization: $x^2 + 15x + 54 = 0$.", "answer": "$x = -6$ or $x = -9$ (since $x^2+15x+54=(x+6)(x+9)$).", "marks": 3, "difficulty": 2, "frequency": 1 },
+    { "year": 2023, "source": "SSC Board (Official)", "question": "Solve by formula: $5x^2 + 13x + 8 = 0$.", "answer": "$x = -1$ or $x = -\\frac{8}{5}$.", "marks": 4, "difficulty": 3, "frequency": 2 },
+    { "year": 2021, "source": "SSC Board (Official)", "question": "Solve by factorization: $x^2 + x - 20 = 0$.", "answer": "$x = 4$ or $x = -5$.", "marks": 3, "difficulty": 2, "frequency": 2 },
+    { "year": 2021, "source": "SSC Board (Official)", "question": "Solve by formula: $x^2 + 10x + 2 = 0$.", "answer": "$x = -5 \\pm \\sqrt{23}$.", "marks": 4, "difficulty": 3, "frequency": 1 },
+    { "year": 2021, "source": "SSC Board (Official)", "question": "Determine if 3 is a root of $kx^2 - 10x + 3 = 0$ (find k).", "answer": "$k = 3$.", "marks": 2, "difficulty": 3, "frequency": 1 },
+    { "year": 2020, "source": "SSC Board", "question": "Find nature of roots of $x^2 - 6x + 9 = 0$.", "answer": "Equal real roots (Δ = 0).", "marks": 2, "difficulty": 2, "frequency": 1 },
+    { "year": 2019, "source": "SSC Board", "question": "Solve: $2x^2 - 7x + 3 = 0$ by factorization.", "answer": "$x = 3$ or $x = \\frac{1}{2}$.", "marks": 3, "difficulty": 2, "frequency": 1 }
+  ],
+  "mostRepeatedQuestions": [
+    { "question": "Factor and solve $x^2 + x - 20 = 0$ (by factorization).", "occurrences": 2, "answer": "$x = 4$ or $x = -5$." },
+    { "question": "Solve $5x^2 + 13x + 8 = 0$ (by formula).", "occurrences": 2, "answer": "$x = -1$ or $x = -\\frac{8}{5}$." },
+    { "question": "Find k if 3 is a root of $kx^2 - 10x + 3 = 0$.", "occurrences": 1, "answer": "$k = 3$." }
+  ],
+  "lastMinuteRevision": [
+    "Convert the equation to standard form $ax^2+bx+c=0$ before solving.",
+    "Always compute the discriminant $\\Delta=b^2-4ac$ and note its sign.",
+    "When using the quadratic formula, include both $\\pm$ cases.",
+    "Remember $x_1+x_2=-b/a$ and $x_1x_2=c/a$ to check work.",
+    "List all roots clearly and box the final answers."
+  ],
+  "revisionChecklist": [
+    "Can identify a, b, c in standard form",
+    "Know all three solving methods",
+    "Can compute and interpret discriminant",
+    "Remember Vieta's formulas",
+    "Can form equation from given roots"
+  ],
+  "goodPracticeQuestions": [
+    { "question": "Solve $5x^2 - 10x + 3 = 0$.", "answer": "$x = 1 \\pm \\frac{2}{5}$ (via quadratic formula).", "difficulty": 4 },
+    { "question": "Write the equation with roots 2 and -3.", "answer": "If sum = -1 and product = -6, equation is $x^2 + x - 6 = 0$.", "difficulty": 3 },
+    { "question": "Complete the square: $x^2 + 6x + 5 = 0$.", "answer": "Rewrite as $(x+3)^2 - 4 = 0$, so $(x+3)^2 = 4$, giving x = -1 or -5.", "difficulty": 4 },
+    { "question": "Factorize: $x^2 - 11 = 0$.", "answer": "$x = \\pm\\sqrt{11}$.", "difficulty": 2 }
+  ],
+  "mcqs": [
+    {
+      "question": "The discriminant of $x^2 - 4x + 4 = 0$ is:",
+      "options": ["0", "4", "8", "16"],
+      "correctIndex": 0,
+      "explanation": "Δ = b² - 4ac = 16 - 16 = 0, so roots are equal."
+    },
+    {
+      "question": "Sum of roots of $2x^2 - 8x + 6 = 0$ is:",
+      "options": ["4", "-4", "3", "-3"],
+      "correctIndex": 0,
+      "explanation": "Sum = -b/a = -(-8)/2 = 4."
+    },
+    {
+      "question": "Product of roots of $x^2 - 5x + 6 = 0$ is:",
+      "options": ["5", "6", "-5", "-6"],
+      "correctIndex": 1,
+      "explanation": "Product = c/a = 6/1 = 6."
+    },
+    {
+      "question": "If Δ < 0, the roots are:",
+      "options": ["Real and distinct", "Real and equal", "Complex", "Rational"],
+      "correctIndex": 2,
+      "explanation": "Negative discriminant means no real roots; roots are complex conjugates."
+    },
+    {
+      "question": "Which is NOT a quadratic equation?",
+      "options": ["x² + 1 = 0", "x² = 4", "x + 2 = 0", "2x² - x = 5"],
+      "correctIndex": 2,
+      "explanation": "x + 2 = 0 is linear (degree 1), not quadratic (degree 2)."
+    }
+  ],
+  "flashcards": [
+    { "front": "Quadratic formula?", "back": "$x = \\frac{-b \\pm \\sqrt{b^2-4ac}}{2a}$" },
+    { "front": "Discriminant formula?", "back": "$\\Delta = b^2 - 4ac$" },
+    { "front": "Sum of roots?", "back": "$x_1 + x_2 = -b/a$" },
+    { "front": "Product of roots?", "back": "$x_1 \\cdot x_2 = c/a$" },
+    { "front": "Δ > 0 means?", "back": "Two distinct real roots" },
+    { "front": "Δ = 0 means?", "back": "Two equal real roots" },
+    { "front": "Δ < 0 means?", "back": "Two complex (non-real) roots" }
+  ],
+  "commonMistakes": [
+    "Forgetting the ± sign when applying the quadratic formula.",
+    "Mixing up which term is a, b, c when not in standard form.",
+    "Errors in computing $b^2 - 4ac$ (discriminant) or taking square roots.",
+    "Not checking if a given value actually satisfies the equation.",
+    "Overlooking sign errors when factorizing."
+  ],
+  "examTips": [
+    "Always rewrite the equation in $ax^2+bx+c=0$ form to identify a, b, c.",
+    "Label each step (factorization, formula) to get partial credit if stuck.",
+    "Double-check arithmetic under the square root for mistakes.",
+    "Write root values clearly (with ± if needed) and specify them as answers.",
+    "Use Vieta's formulas to quickly verify roots or form equations."
+  ],
+  "tags": ["algebra", "quadratic", "formula", "roots", "discriminant"],
+  "resources": [
+    { "type": "Balbharati Textbook (Algebra, English)", "url": "https://balbharati.in/algebra-maths1" },
+    { "type": "Maharashtra SSC Algebra PYQs (Shaalaa)", "url": "https://www.shaalaa.com/question-paper-solution/maharashtra-board-ssc-algebra-mathematics-1-10th-standard" },
+    { "type": "Chapter Solutions (Shaalaa)", "url": "https://www.shaalaa.com/textbook-solutions/c/balbharati-solutions-algebra-mathematics-1-english-standard-10-maharashtra-state-board-chapter-2-quadratic-equations_685" }
+  ],
+  "metadata": { "author": "Generated by AI (reviewed against Balbharati)", "generatedDate": "2026-06-20" }
+}

@@ -1,0 +1,67 @@
+{
+  "id": "financial-planning",
+  "title": "Financial Planning",
+  "chapterNumber": 4,
+  "estimatedRevisionTime": "12 minutes",
+  "marksWeightage": "8 marks",
+  "difficulty": 3,
+  "fiveMinuteSummary": [
+    "Simple Interest: $SI = \\frac{P \\times R \\times T}{100}$",
+    "Compound Interest: Amount grows on previous amount each period.",
+    "GST is calculated on taxable value.",
+    "Share market: dividend, face value, market value.",
+    "Always identify P, R, T and whether interest is simple or compound."
+  ],
+  "detailedSummary": "Financial Planning covers **Simple Interest (SI)**, **Compound Interest (CI)**, **GST**, and basics of **shares and mutual funds**. Simple interest is calculated only on principal. Compound interest is calculated on accumulated amount. GST questions involve finding taxable amount or total bill. Share problems involve dividend yield and investment returns.",
+  "learningObjectives": [
+    "Calculate simple and compound interest.",
+    "Solve GST-related problems.",
+    "Understand share market terminology.",
+    "Compare SI and CI for same principal.",
+    "Apply formulas to real financial scenarios."
+  ],
+  "importantTopics": ["Simple Interest", "Compound Interest", "GST", "Shares & Dividend", "Return on Investment"],
+  "importantDefinitions": [
+    "\"Principal (P)\": The initial amount borrowed or invested.",
+    "\"Rate (R)\": Annual interest rate in percent.",
+    "\"Time (T)\": Duration in years.",
+    "\"GST\": Goods and Services Tax added to taxable value."
+  ],
+  "allImportantFormulas": [
+    { "latex": "$SI = \\frac{P \\times R \\times T}{100}$", "plain": "Simple Interest" },
+    { "latex": "$A = P(1 + \\frac{R}{100})^T$", "plain": "Amount (Compound Interest, annual)" },
+    { "latex": "$CI = A - P$", "plain": "Compound Interest = Amount - Principal" },
+    { "latex": "$GST\\ Amount = \\frac{Rate}{100} \\times Taxable\\ Value$", "plain": "GST calculation" }
+  ],
+  "mostImportantQuestions": [
+    { "question": "Find SI on ₹8000 at 6% for 3 years.", "answer": "₹1440", "steps": "SI = (8000 × 6 × 3)/100 = 1440.", "difficulty": 2, "marks": 2, "topic": "Simple Interest", "examTip": "Keep units consistent (years)." },
+    { "question": "Find amount on ₹10000 at 10% CI for 2 years.", "answer": "₹12100", "steps": "A = 10000(1.1)² = 12100.", "difficulty": 3, "marks": 3, "topic": "Compound Interest", "examTip": "Use A = P(1+R/100)^T for annual compounding." }
+  ],
+  "previousYearQuestions": [
+    { "year": 2023, "source": "SSC Board", "question": "A TV costs ₹15000 plus 18% GST. Find total price.", "answer": "₹17700", "marks": 2, "difficulty": 2, "frequency": 1 },
+    { "year": 2021, "source": "SSC Board", "question": "Compare SI and CI on ₹5000 at 8% for 2 years.", "answer": "SI=₹800, CI=₹832, difference=₹32", "marks": 4, "difficulty": 3, "frequency": 1 }
+  ],
+  "mostRepeatedQuestions": [
+    { "question": "Calculate Simple Interest for given P, R, T.", "occurrences": 2, "answer": "SI = PRT/100" },
+    { "question": "GST calculation on a product price.", "occurrences": 2, "answer": "Total = Price + (Rate/100 × Price)" }
+  ],
+  "lastMinuteRevision": ["SI = PRT/100", "A = P(1+R/100)^T", "CI = A - P", "GST adds to base price", "Compare SI vs CI for 2+ years"],
+  "revisionChecklist": ["Know SI and CI formulas", "Can calculate GST", "Understand share dividend basics", "Convert months to years when needed"],
+  "goodPracticeQuestions": [
+    { "question": "Find CI on ₹20000 at 5% for 3 years.", "answer": "₹3152.50", "difficulty": 3 },
+    { "question": "Price after 28% GST on ₹2500?", "answer": "₹3200", "difficulty": 2 }
+  ],
+  "mcqs": [
+    { "question": "SI on ₹1000 at 5% for 2 years is:", "options": ["₹50", "₹100", "₹150", "₹200"], "correctIndex": 1, "explanation": "SI = (1000×5×2)/100 = 100." },
+    { "question": "CI is always ___ SI for same P, R, T (T≥2):", "options": ["Less than", "Equal to", "Greater than", "Unrelated"], "correctIndex": 2, "explanation": "CI earns interest on interest, so it's greater for T≥2." }
+  ],
+  "flashcards": [
+    { "front": "Simple Interest formula?", "back": "$SI = PRT/100$" },
+    { "front": "Compound Amount formula?", "back": "$A = P(1+R/100)^T$" }
+  ],
+  "commonMistakes": ["Not converting months to years", "Using SI formula for CI problems", "Adding GST incorrectly", "Rounding errors in CI"],
+  "examTips": ["State P, R, T before calculating", "Show formula substitution", "For GST, clarify if rate is on original or total"],
+  "tags": ["algebra", "finance", "interest", "gst"],
+  "resources": [{ "type": "Balbharati Textbook", "url": "https://balbharati.in/algebra-maths1" }],
+  "metadata": { "author": "Durva Revision Platform", "generatedDate": "2026-06-20" }
+}
